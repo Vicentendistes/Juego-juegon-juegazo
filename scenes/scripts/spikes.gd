@@ -2,7 +2,7 @@ extends StaticBody2D
 
 func _ready():
 	var area = $Area2D
-	var state = area.connect("body_entered", self, "_on_area_body_entered")
+	var state = area.connect("body_entered", Callable(self, "_on_area_body_entered"))
 	if state:
 		print("error al conectar")
 

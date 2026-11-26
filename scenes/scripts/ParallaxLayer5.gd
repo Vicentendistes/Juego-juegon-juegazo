@@ -1,7 +1,7 @@
 extends ParallaxLayer
 
 
-export(float) var CLOUD_SPEED = -8.0
+@export var CLOUD_SPEED: float = -8.0
 
 func _process(delta):
 	self.motion_offset.x += CLOUD_SPEED * delta

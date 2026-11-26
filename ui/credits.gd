@@ -1,7 +1,7 @@
 extends MarginContainer
 
-onready var credits_container = $ScrollContainer/CreditsContainer
-onready var scroll_container = $ScrollContainer
+@onready var credits_container = $ScrollContainer/CreditsContainer
+@onready var scroll_container = $ScrollContainer
 var scroll_speed = 1
 var scroll_ended = false
 var scroll_pause = false
@@ -34,16 +34,14 @@ var credits = [
 	{
 	"name": "Fire Animation - Pixel Art FX Sprites  ",
 	"autor": "brullov.itch.io"
-	},
-	{
-	"name": "Not Jam Music Pack",
-	"autor": "not-jam.itch.io"
 	}
 ]
 
 func _ready():
+	#activate input
+	get_tree().get_root().set_disable_input(false)
 	MusicController.play_credits_music()
-	$ScrollContainer.get_v_scrollbar().rect_scale.x = 0
+	$ScrollContainer.get_v_scroll_bar().scale.x = 0
 	for credit in credits:
 		var h_separator = HSeparator.new()
 		h_separator.theme_type_variation = "SmallSeparator"
@@ -57,7 +55,7 @@ func _ready():
 	
 	#Copy from tutorial
 	set_physics_process(false)
-	yield(get_tree().create_timer(1), "timeout")
+	await get_tree().create_timer(1).timeout
 	set_physics_process(true)
 	
 func _physics_process(_delta):
@@ -71,18 +69,16 @@ func _physics_process(_delta):
 		
 func _input(event):
 	if event.is_action_pressed("quit"):
-		SceneTransition.change_scene("res://ui/main_menu.tscn")
+		SceneTransition.change_scene_to_file("res://ui/main_menu.tscn")
 		
 func _create_label(text) -> Label:
 	var label = Label.new()
 	label.text = text
-	label.align = Label.ALIGN_CENTER
-	label.autowrap = true
 	return label
 	
 func _to_main_menu():
 	if not scroll_ended:
 		scroll_ended = true
-		yield(get_tree().create_timer(2), "timeout")
-		SceneTransition.change_scene("res://ui/main_menu.tscn")
+		await get_tree().create_timer(2).timeout
+		SceneTransition.change_scene_to_file("res://ui/main_menu.tscn")
 

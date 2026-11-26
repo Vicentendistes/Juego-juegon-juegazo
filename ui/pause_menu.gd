@@ -1,23 +1,23 @@
 extends MarginContainer
 
-onready var v_box_container = $VBoxContainer
-onready var resume = $"%Resume"
-onready var restart = $"%Restart"
-onready var settings = $"%Settings"
-onready var main_menu = $"%MainMenu"
+@onready var v_box_container = $VBoxContainer
+@onready var resume = $"%Resume"
+@onready var restart = $"%Restart"
+@onready var settings = $"%Settings"
+@onready var main_menu = $"%MainMenu"
 
-onready var v_box_container_2 = $VBoxContainer2
-onready var fullscreen = $"%Fullscreen"
-onready var tiempo = $"%Tiempo"
-onready var music = $"%Music"
-onready var sound = $"%Sound"
-onready var back = $"%Back"
+@onready var v_box_container_2 = $VBoxContainer2
+@onready var fullscreen = $"%Fullscreen"
+@onready var tiempo = $"%Tiempo"
+@onready var music = $"%Music"
+@onready var sound = $"%Sound"
+@onready var back = $"%Back"
 
-onready var v_box_container_3 = $VBoxContainer3
-onready var next = $VBoxContainer3/Next
-onready var restart2 = $VBoxContainer3/Restart
-onready var main_menu2 = $VBoxContainer3/MainMenu
-onready var animation = $Animation
+@onready var v_box_container_3 = $VBoxContainer3
+@onready var next = $VBoxContainer3/Next
+@onready var restart2 = $VBoxContainer3/Restart
+@onready var main_menu2 = $VBoxContainer3/MainMenu
+@onready var animation = $Animation
 
 
 func _ready():
@@ -27,25 +27,25 @@ func _ready():
 	v_box_container_3.visible = false
 	
 	#Pause
-	resume.connect("pressed", self, "_on_resume_pressed")
-	restart.connect("pressed", self, "_on_restart_pressed")
-	main_menu.connect("pressed", self, "_on_main_menu_pressed")
+	resume.connect("pressed", Callable(self, "_on_resume_pressed"))
+	restart.connect("pressed", Callable(self, "_on_restart_pressed"))
+	main_menu.connect("pressed", Callable(self, "_on_main_menu_pressed"))
 	
 	#Completed
-	restart2.connect("pressed", self, "_on_restart_pressed")
-	main_menu2.connect("pressed", self, "_on_main_menu_pressed")
-	next.connect("pressed", self, "_on_next_pressed")
+	restart2.connect("pressed", Callable(self, "_on_restart_pressed"))
+	main_menu2.connect("pressed", Callable(self, "_on_main_menu_pressed"))
+	next.connect("pressed", Callable(self, "_on_next_pressed"))
 	
 	#Settings
-	if OS.window_fullscreen:
-		fullscreen.pressed = true
+	if ((get_window().mode == Window.MODE_EXCLUSIVE_FULLSCREEN) or (get_window().mode == Window.MODE_FULLSCREEN)):
+		fullscreen.button_pressed = true
 	if Global.time_show:
-		tiempo.pressed = true
-	settings.connect("pressed", self, "_on_settings_pressed")
-	fullscreen.connect("toggled", self, "_on_fullscreen_toggled")
-	tiempo.connect("toggled", self, "_on_tiempo_toggled")
-	back.connect("pressed", self, "_on_back_pressed")
-	music.connect("value_changed", self, "_on_Music_value_changed")
+		tiempo.button_pressed = true
+	settings.connect("pressed", Callable(self, "_on_settings_pressed"))
+	fullscreen.connect("toggled", Callable(self, "_on_fullscreen_toggled"))
+	tiempo.connect("toggled", Callable(self, "_on_tiempo_toggled"))
+	back.connect("pressed", Callable(self, "_on_back_pressed"))
+	music.connect("value_changed", Callable(self, "_on_Music_value_changed"))
 	music.value = MusicController.volume
 	hide()
 	
@@ -79,7 +79,7 @@ func _on_restart_pressed():
 	
 func _on_main_menu_pressed():
 	get_tree().paused = false
-	SceneTransition.change_scene("res://ui/main_menu.tscn")
+	SceneTransition.change_scene_to_file("res://ui/main_menu.tscn")
 
 func _on_settings_pressed():
 	v_box_container.visible = false
@@ -88,7 +88,7 @@ func _on_settings_pressed():
 
 #==============================[SETTINGS SIGNALS]==================================
 func _on_fullscreen_toggled(button_pressed):
-	OS.set_window_fullscreen(button_pressed)
+	get_window().mode = Window.MODE_EXCLUSIVE_FULLSCREEN if (button_pressed) else Window.MODE_WINDOWED
 	
 func _on_tiempo_toggled(button_pressed):
 	Global.time_show = button_pressed
@@ -106,7 +106,7 @@ func _on_Music_value_changed(value):
 #==============================[COMPLETED SIGNALS]==================================
 func completed()->void:
 	Data.set_max_time(Global.time)
-	print(Data.time_levels)
+	Data.set_max_colection(len(Data.current_colection))
 	Data.set_max_level(Data.current_level + 1)#actualiza el progreso
 	self.set_process_input(false)
 	Global.time_on = false
@@ -132,6 +132,6 @@ func _on_next_pressed():
 	get_tree().paused = false
 	#Change next level
 	if (Data.current_level)< len(Data.levels):
-		SceneTransition.change_scene(Data.levels[Data.current_level])
+		SceneTransition.change_scene_to_file(Data.levels[Data.current_level])
 	else:
-		SceneTransition.change_scene("res://ui/credits.tscn")
+		SceneTransition.change_scene_to_file("res://ui/credits.tscn")

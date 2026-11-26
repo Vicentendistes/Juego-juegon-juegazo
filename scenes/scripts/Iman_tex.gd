@@ -1,4 +1,4 @@
-extends Sprite
+extends Sprite2D
 
 # Declare member variables here. Examples:
 # var a = 2
@@ -7,8 +7,8 @@ extends Sprite
 
 # Called when the node enters the scene tree for the first time.
 func _ready():
-	material.set_shader_param("aura_width", 0)
+	material.set_shader_parameter("aura_width", 0)
  # Replace with function body.
 
 func aura(s):
-	material.set_shader_param("aura_width", s)
+	material.set_shader_parameter("aura_width", s)

@@ -1,18 +1,18 @@
 [gd_scene load_steps=42 format=2]
 
-[ext_resource path="res://assets/hooded figure asset pack/idle.png" type="Texture" id=1]
+[ext_resource path="res://assets/hooded figure asset pack/idle.png" type="Texture2D" id=1]
 [ext_resource path="res://scenes/scripts/charlie.gd" type="Script" id=2]
-[ext_resource path="res://assets/hooded figure asset pack/run.png" type="Texture" id=3]
-[ext_resource path="res://assets/hooded figure asset pack/jump.png" type="Texture" id=4]
-[ext_resource path="res://assets/hooded figure asset pack/fall.png" type="Texture" id=5]
+[ext_resource path="res://assets/hooded figure asset pack/run.png" type="Texture2D" id=3]
+[ext_resource path="res://assets/hooded figure asset pack/jump.png" type="Texture2D" id=4]
+[ext_resource path="res://assets/hooded figure asset pack/fall.png" type="Texture2D" id=5]
 [ext_resource path="res://scenes/timer_label.tscn" type="PackedScene" id=6]
-[ext_resource path="res://assets/Glacial-mountains-parallax-background_vnitti/Layers/clouds_bg.png" type="Texture" id=7]
-[ext_resource path="res://assets/Glacial-mountains-parallax-background_vnitti/Layers/cloud_lonely.png" type="Texture" id=8]
-[ext_resource path="res://assets/BG_DesertMountains/background2.png" type="Texture" id=9]
-[ext_resource path="res://assets/BG_DesertMountains/background3.png" type="Texture" id=10]
-[ext_resource path="res://assets/Glacial-mountains-parallax-background_vnitti/Layers/sky_lightened.png" type="Texture" id=11]
+[ext_resource path="res://assets/Glacial-mountains-parallax-background_vnitti/Layers/clouds_bg.png" type="Texture2D" id=7]
+[ext_resource path="res://assets/Glacial-mountains-parallax-background_vnitti/Layers/cloud_lonely.png" type="Texture2D" id=8]
+[ext_resource path="res://assets/BG_DesertMountains/background2.png" type="Texture2D" id=9]
+[ext_resource path="res://assets/BG_DesertMountains/background3.png" type="Texture2D" id=10]
+[ext_resource path="res://assets/Glacial-mountains-parallax-background_vnitti/Layers/sky_lightened.png" type="Texture2D" id=11]
 [ext_resource path="res://scenes/scripts/cloud_layer.gd" type="Script" id=13]
-[ext_resource path="res://assets/Varios/ballBlue_10.png" type="Texture" id=14]
+[ext_resource path="res://assets/Varios/ballBlue_10.png" type="Texture2D" id=14]
 [ext_resource path="res://ui/pause_menu.tscn" type="PackedScene" id=15]
 
 [sub_resource type="CapsuleShape2D" id=23]
@@ -22,38 +22,38 @@ height = 5.9
 [sub_resource type="Animation" id=2]
 length = 0.001
 tracks/0/type = "value"
-tracks/0/path = NodePath("Pivot/Sprite:frame")
+tracks/0/path = NodePath("Pivot/Sprite2D:frame")
 tracks/0/interp = 1
 tracks/0/loop_wrap = true
 tracks/0/imported = false
 tracks/0/enabled = true
 tracks/0/keys = {
-"times": PoolRealArray( 0 ),
-"transitions": PoolRealArray( 1 ),
+"times": PackedFloat32Array( 0 ),
+"transitions": PackedFloat32Array( 1 ),
 "update": 0,
 "values": [ 0 ]
 }
 tracks/1/type = "value"
-tracks/1/path = NodePath("Pivot/Sprite:texture")
+tracks/1/path = NodePath("Pivot/Sprite2D:texture")
 tracks/1/interp = 1
 tracks/1/loop_wrap = true
 tracks/1/imported = false
 tracks/1/enabled = true
 tracks/1/keys = {
-"times": PoolRealArray( 0 ),
-"transitions": PoolRealArray( 1 ),
+"times": PackedFloat32Array( 0 ),
+"transitions": PackedFloat32Array( 1 ),
 "update": 0,
 "values": [ ExtResource( 1 ) ]
 }
 tracks/2/type = "value"
-tracks/2/path = NodePath("Pivot/Sprite:hframes")
+tracks/2/path = NodePath("Pivot/Sprite2D:hframes")
 tracks/2/interp = 1
 tracks/2/loop_wrap = true
 tracks/2/imported = false
 tracks/2/enabled = true
 tracks/2/keys = {
-"times": PoolRealArray( 0 ),
-"transitions": PoolRealArray( 1 ),
+"times": PackedFloat32Array( 0 ),
+"transitions": PackedFloat32Array( 1 ),
 "update": 0,
 "values": [ 4 ]
 }
@@ -63,38 +63,38 @@ resource_name = "fall"
 length = 0.2
 loop = true
 tracks/0/type = "value"
-tracks/0/path = NodePath("Pivot/Sprite:texture")
+tracks/0/path = NodePath("Pivot/Sprite2D:texture")
 tracks/0/interp = 1
 tracks/0/loop_wrap = true
 tracks/0/imported = false
 tracks/0/enabled = true
 tracks/0/keys = {
-"times": PoolRealArray( 0 ),
-"transitions": PoolRealArray( 1 ),
+"times": PackedFloat32Array( 0 ),
+"transitions": PackedFloat32Array( 1 ),
 "update": 1,
 "values": [ ExtResource( 5 ) ]
 }
 tracks/1/type = "value"
-tracks/1/path = NodePath("Pivot/Sprite:hframes")
+tracks/1/path = NodePath("Pivot/Sprite2D:hframes")
 tracks/1/interp = 1
 tracks/1/loop_wrap = true
 tracks/1/imported = false
 tracks/1/enabled = true
 tracks/1/keys = {
-"times": PoolRealArray( 0 ),
-"transitions": PoolRealArray( 1 ),
+"times": PackedFloat32Array( 0 ),
+"transitions": PackedFloat32Array( 1 ),
 "update": 1,
 "values": [ 2 ]
 }
 tracks/2/type = "value"
-tracks/2/path = NodePath("Pivot/Sprite:frame")
+tracks/2/path = NodePath("Pivot/Sprite2D:frame")
 tracks/2/interp = 1
 tracks/2/loop_wrap = true
 tracks/2/imported = false
 tracks/2/enabled = true
 tracks/2/keys = {
-"times": PoolRealArray( 0, 0.1 ),
-"transitions": PoolRealArray( 1, 1 ),
+"times": PackedFloat32Array( 0, 0.1 ),
+"transitions": PackedFloat32Array( 1, 1 ),
 "update": 1,
 "values": [ 0, 1 ]
 }
@@ -104,38 +104,38 @@ resource_name = "idle"
 length = 0.4
 loop = true
 tracks/0/type = "value"
-tracks/0/path = NodePath("Pivot/Sprite:frame")
+tracks/0/path = NodePath("Pivot/Sprite2D:frame")
 tracks/0/interp = 1
 tracks/0/loop_wrap = true
 tracks/0/imported = false
 tracks/0/enabled = true
 tracks/0/keys = {
-"times": PoolRealArray( 0, 0.1, 0.2, 0.3 ),
-"transitions": PoolRealArray( 1, 1, 1, 1 ),
+"times": PackedFloat32Array( 0, 0.1, 0.2, 0.3 ),
+"transitions": PackedFloat32Array( 1, 1, 1, 1 ),
 "update": 1,
 "values": [ 0, 1, 2, 3 ]
 }
 tracks/1/type = "value"
-tracks/1/path = NodePath("Pivot/Sprite:texture")
+tracks/1/path = NodePath("Pivot/Sprite2D:texture")
 tracks/1/interp = 1
 tracks/1/loop_wrap = true
 tracks/1/imported = false
 tracks/1/enabled = true
 tracks/1/keys = {
-"times": PoolRealArray( 0 ),
-"transitions": PoolRealArray( 1 ),
+"times": PackedFloat32Array( 0 ),
+"transitions": PackedFloat32Array( 1 ),
 "update": 1,
 "values": [ ExtResource( 1 ) ]
 }
 tracks/2/type = "value"
-tracks/2/path = NodePath("Pivot/Sprite:hframes")
+tracks/2/path = NodePath("Pivot/Sprite2D:hframes")
 tracks/2/interp = 1
 tracks/2/loop_wrap = true
 tracks/2/imported = false
 tracks/2/enabled = true
 tracks/2/keys = {
-"times": PoolRealArray( 0 ),
-"transitions": PoolRealArray( 1 ),
+"times": PackedFloat32Array( 0 ),
+"transitions": PackedFloat32Array( 1 ),
 "update": 1,
 "values": [ 4 ]
 }
@@ -145,38 +145,38 @@ resource_name = "jump"
 length = 0.2
 loop = true
 tracks/0/type = "value"
-tracks/0/path = NodePath("Pivot/Sprite:texture")
+tracks/0/path = NodePath("Pivot/Sprite2D:texture")
 tracks/0/interp = 1
 tracks/0/loop_wrap = true
 tracks/0/imported = false
 tracks/0/enabled = true
 tracks/0/keys = {
-"times": PoolRealArray( 0 ),
-"transitions": PoolRealArray( 1 ),
+"times": PackedFloat32Array( 0 ),
+"transitions": PackedFloat32Array( 1 ),
 "update": 1,
 "values": [ ExtResource( 4 ) ]
 }
 tracks/1/type = "value"
-tracks/1/path = NodePath("Pivot/Sprite:hframes")
+tracks/1/path = NodePath("Pivot/Sprite2D:hframes")
 tracks/1/interp = 1
 tracks/1/loop_wrap = true
 tracks/1/imported = false
 tracks/1/enabled = true
 tracks/1/keys = {
-"times": PoolRealArray( 0, 0.00555563 ),
-"transitions": PoolRealArray( 1, 1 ),
+"times": PackedFloat32Array( 0, 0.00555563 ),
+"transitions": PackedFloat32Array( 1, 1 ),
 "update": 1,
 "values": [ 2, 2 ]
 }
 tracks/2/type = "value"
-tracks/2/path = NodePath("Pivot/Sprite:frame")
+tracks/2/path = NodePath("Pivot/Sprite2D:frame")
 tracks/2/interp = 1
 tracks/2/loop_wrap = true
 tracks/2/imported = false
 tracks/2/enabled = true
 tracks/2/keys = {
-"times": PoolRealArray( 0, 0.1 ),
-"transitions": PoolRealArray( 1, 1 ),
+"times": PackedFloat32Array( 0, 0.1 ),
+"transitions": PackedFloat32Array( 1, 1 ),
 "update": 1,
 "values": [ 0, 1 ]
 }
@@ -186,38 +186,38 @@ resource_name = "run"
 length = 0.6
 loop = true
 tracks/0/type = "value"
-tracks/0/path = NodePath("Pivot/Sprite:texture")
+tracks/0/path = NodePath("Pivot/Sprite2D:texture")
 tracks/0/interp = 1
 tracks/0/loop_wrap = true
 tracks/0/imported = false
 tracks/0/enabled = true
 tracks/0/keys = {
-"times": PoolRealArray( 0 ),
-"transitions": PoolRealArray( 1 ),
+"times": PackedFloat32Array( 0 ),
+"transitions": PackedFloat32Array( 1 ),
 "update": 1,
 "values": [ ExtResource( 3 ) ]
 }
 tracks/1/type = "value"
-tracks/1/path = NodePath("Pivot/Sprite:hframes")
+tracks/1/path = NodePath("Pivot/Sprite2D:hframes")
 tracks/1/interp = 1
 tracks/1/loop_wrap = true
 tracks/1/imported = false
 tracks/1/enabled = true
 tracks/1/keys = {
-"times": PoolRealArray( 0 ),
-"transitions": PoolRealArray( 1 ),
+"times": PackedFloat32Array( 0 ),
+"transitions": PackedFloat32Array( 1 ),
 "update": 1,
 "values": [ 6 ]
 }
 tracks/2/type = "value"
-tracks/2/path = NodePath("Pivot/Sprite:frame")
+tracks/2/path = NodePath("Pivot/Sprite2D:frame")
 tracks/2/interp = 1
 tracks/2/loop_wrap = true
 tracks/2/imported = false
 tracks/2/enabled = true
 tracks/2/keys = {
-"times": PoolRealArray( 0, 0.1, 0.2, 0.3, 0.4, 0.5 ),
-"transitions": PoolRealArray( 1, 1, 1, 1, 1, 1 ),
+"times": PackedFloat32Array( 0, 0.1, 0.2, 0.3, 0.4, 0.5 ),
+"transitions": PackedFloat32Array( 1, 1, 1, 1, 1, 1 ),
 "update": 1,
 "values": [ 0, 1, 2, 3, 4, 5 ]
 }
@@ -271,10 +271,10 @@ graph_offset = Vector2( -113.476, -72.1759 )
 radius = 100.0
 
 [sub_resource type="Gradient" id=29]
-offsets = PoolRealArray( 0.554839, 1 )
-colors = PoolColorArray( 1, 1, 1, 1, 1, 1, 1, 0 )
+offsets = PackedFloat32Array( 0.554839, 1 )
+colors = PackedColorArray( 1, 1, 1, 1, 1, 1, 1, 0 )
 
-[sub_resource type="GradientTexture" id=25]
+[sub_resource type="GradientTexture2D" id=25]
 gradient = SubResource( 29 )
 
 [sub_resource type="Curve" id=30]
@@ -283,7 +283,7 @@ _data = [ Vector2( 0, 1 ), 0.0, 0.0, 0, 0, Vector2( 1, 0 ), 0.0, 0.0, 0, 0 ]
 [sub_resource type="CurveTexture" id=28]
 curve = SubResource( 30 )
 
-[sub_resource type="ParticlesMaterial" id=31]
+[sub_resource type="ParticleProcessMaterial" id=31]
 emission_shape = 1
 emission_sphere_radius = 4.0
 flag_disable_z = true
@@ -298,25 +298,25 @@ scale_curve = SubResource( 28 )
 color = Color( 0, 0.929412, 1, 1 )
 color_ramp = SubResource( 25 )
 
-[node name="Charlie" type="KinematicBody2D" groups=["Player"]]
+[node name="Charlie" type="CharacterBody2D" groups=["Player"]]
 collision_mask = 0
 script = ExtResource( 2 )
 
 [node name="ParallaxBackground" type="ParallaxBackground" parent="."]
-pause_mode = 2
+process_mode = 3
 
 [node name="ParallaxLayer0" type="ParallaxLayer" parent="ParallaxBackground"]
 position = Vector2( 0, 0.8 )
 motion_scale = Vector2( 0, 0 )
 motion_mirroring = Vector2( 384, 0 )
 
-[node name="Sprite" type="Sprite" parent="ParallaxBackground/ParallaxLayer0"]
+[node name="Sprite2D" type="Sprite2D" parent="ParallaxBackground/ParallaxLayer0"]
 modulate = Color( 0.988235, 0.964706, 0.839216, 1 )
 position = Vector2( 0, -160 )
 texture = ExtResource( 11 )
 centered = false
 
-[node name="Sprite2" type="Sprite" parent="ParallaxBackground/ParallaxLayer0"]
+[node name="Sprite2" type="Sprite2D" parent="ParallaxBackground/ParallaxLayer0"]
 modulate = Color( 0.988235, 0.964706, 0.839216, 1 )
 position = Vector2( 384, -160 )
 texture = ExtResource( 11 )
@@ -327,13 +327,13 @@ motion_scale = Vector2( 0, 0 )
 motion_mirroring = Vector2( 384, 0 )
 script = ExtResource( 13 )
 
-[node name="Sprite" type="Sprite" parent="ParallaxBackground/ParallaxLayer1"]
+[node name="Sprite2D" type="Sprite2D" parent="ParallaxBackground/ParallaxLayer1"]
 modulate = Color( 0.988235, 0.964706, 0.839216, 1 )
 position = Vector2( 0, -120 )
 texture = ExtResource( 7 )
 centered = false
 
-[node name="Sprite2" type="Sprite" parent="ParallaxBackground/ParallaxLayer1"]
+[node name="Sprite2" type="Sprite2D" parent="ParallaxBackground/ParallaxLayer1"]
 modulate = Color( 0.988235, 0.964706, 0.839216, 1 )
 position = Vector2( 384, -120 )
 texture = ExtResource( 7 )
@@ -343,7 +343,7 @@ centered = false
 motion_scale = Vector2( 0.1, 0 )
 motion_mirroring = Vector2( 640, 0 )
 
-[node name="Sprite" type="Sprite" parent="ParallaxBackground/ParallaxLayer2"]
+[node name="Sprite2D" type="Sprite2D" parent="ParallaxBackground/ParallaxLayer2"]
 position = Vector2( 320, -16 )
 texture = ExtResource( 9 )
 
@@ -351,7 +351,7 @@ texture = ExtResource( 9 )
 motion_scale = Vector2( 0.2, 0 )
 motion_mirroring = Vector2( 640, 0 )
 
-[node name="Sprite" type="Sprite" parent="ParallaxBackground/ParallaxLayer3"]
+[node name="Sprite2D" type="Sprite2D" parent="ParallaxBackground/ParallaxLayer3"]
 modulate = Color( 0.988235, 0.964706, 0.839216, 1 )
 position = Vector2( 0, -160 )
 texture = ExtResource( 8 )
@@ -361,27 +361,27 @@ centered = false
 motion_scale = Vector2( 0.2, 0 )
 motion_mirroring = Vector2( 640, 0 )
 
-[node name="Sprite" type="Sprite" parent="ParallaxBackground/ParallaxLayer4"]
+[node name="Sprite2D" type="Sprite2D" parent="ParallaxBackground/ParallaxLayer4"]
 position = Vector2( 0, -312 )
 texture = ExtResource( 10 )
 centered = false
 
 [node name="Pivot" type="Node2D" parent="."]
 
-[node name="Sprite" type="Sprite" parent="Pivot"]
+[node name="Sprite2D" type="Sprite2D" parent="Pivot"]
 texture = ExtResource( 1 )
 hframes = 4
 
-[node name="CameraOffset" type="Position2D" parent="Pivot"]
+[node name="CameraOffset" type="Marker2D" parent="Pivot"]
 position = Vector2( 51, -27 )
 
 [node name="Camera2D" type="Camera2D" parent="Pivot/CameraOffset"]
 current = true
 process_mode = 0
 limit_left = 0
-drag_margin_h_enabled = true
-drag_margin_v_enabled = true
-smoothing_enabled = true
+drag_horizontal_enabled = true
+drag_vertical_enabled = true
+position_smoothing_enabled = true
 editor_draw_drag_margin = true
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="."]
@@ -407,7 +407,7 @@ collision_mask = 2
 visible = false
 shape = SubResource( 22 )
 
-[node name="BallBlue10" type="Sprite" parent="Area2D"]
+[node name="BallBlue10" type="Sprite2D" parent="Area2D"]
 self_modulate = Color( 1, 1, 1, 0.14902 )
 position = Vector2( 0, 0.087439 )
 scale = Vector2( 1.40541, 1.40422 )
@@ -416,11 +416,11 @@ texture = ExtResource( 14 )
 [node name="CanvasLayer" type="CanvasLayer" parent="."]
 
 [node name="PauseMenu" parent="CanvasLayer" instance=ExtResource( 15 )]
-pause_mode = 2
+process_mode = 3
 
 [node name="timer_label" parent="CanvasLayer" instance=ExtResource( 6 )]
 
-[node name="dead" type="Particles2D" parent="."]
+[node name="dead" type="GPUParticles2D" parent="."]
 position = Vector2( 0, -2 )
 z_index = 1
 emitting = false

@@ -3,7 +3,7 @@ extends Node
 #load the music
 var menu_music = load("res://assets/Intro.wav")
 var snow_music = load("res://assets/Radiatta.wav")
-var dirt_music = load("res://assets/PitcherPerfectTheme.wav")
+var dirt_music = load("res://assets/Comienzo.wav")
 var desert_music = load("res://assets/8bit.wav")
 var complete_music = load("res://assets/Finalmente.wav")
 var credits_music = load("res://assets/Guaracha Austral.wav")
@@ -28,7 +28,7 @@ func play_music(node):
 
 #functions to play the music
 func play_menu_music():
-	song_volume = -16
+	song_volume = -10
 	if MusicController.playing != "Menu":
 		$Music.stream = menu_music
 		update()
@@ -36,7 +36,7 @@ func play_menu_music():
 		playing = "Menu"
 	
 func play_snow_music():
-	song_volume = -12
+	song_volume = -7
 	if playing != "Snow":
 		$Music.stream = snow_music
 		update()
@@ -44,7 +44,7 @@ func play_snow_music():
 		playing = "Snow"
 	
 func play_dirt_music():
-	song_volume = -30
+	song_volume = -7
 	if playing != "Dirt":
 		$Music.stream = dirt_music
 		update()
@@ -52,7 +52,7 @@ func play_dirt_music():
 		playing = "Dirt"
 
 func play_desert_music():
-	song_volume = -20
+	song_volume = -15
 	if playing != "Desert":
 		$Music.stream = desert_music
 		update()
@@ -61,14 +61,14 @@ func play_desert_music():
 		
 func play_complete_music():
 	playing = "Complete"
-	song_volume = -16
+	song_volume = -7
 	$Music.stream = complete_music
 	update()
 	$Music.play()
 	
 func play_credits_music():
 	playing = "Credits"
-	song_volume = -10
+	song_volume = 0
 	$Music.stream = credits_music
 	update()
 	$Music.play()

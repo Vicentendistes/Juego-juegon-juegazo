@@ -4,5 +4,6 @@ func _enter_tree():
 	if Global.respawn:
 		$Charlie.global_position = Global.respawn
 	if not Global.time_on:
+		Data.current_colection = []
 		Global.time = 0
 		Global.time_on = true

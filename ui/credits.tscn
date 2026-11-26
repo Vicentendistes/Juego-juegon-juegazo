@@ -1,19 +1,19 @@
 [gd_scene load_steps=8 format=2]
 
 [ext_resource path="res://resources/new_theme.tres" type="Theme" id=1]
-[ext_resource path="res://fonts/Pizel.ttf" type="DynamicFontData" id=2]
+[ext_resource path="res://fonts/Pizel.ttf" type="FontFile" id=2]
 [ext_resource path="res://ui/credits.gd" type="Script" id=3]
 [ext_resource path="res://scenes/player/charlie_menu.tscn" type="PackedScene" id=4]
 
-[sub_resource type="DynamicFont" id=2]
+[sub_resource type="FontFile" id=2]
 size = 64
 font_data = ExtResource( 2 )
 
-[sub_resource type="DynamicFont" id=1]
+[sub_resource type="FontFile" id=1]
 size = 32
 font_data = ExtResource( 2 )
 
-[sub_resource type="DynamicFont" id=3]
+[sub_resource type="FontFile" id=3]
 font_data = ExtResource( 2 )
 
 [node name="ColorRect" type="ColorRect"]
@@ -25,31 +25,31 @@ color = Color( 0, 0, 0, 1 )
 anchor_right = 1.0
 anchor_bottom = 1.0
 theme = ExtResource( 1 )
-custom_constants/margin_top = 0
-custom_constants/margin_left = 0
-custom_constants/margin_bottom = 0
+theme_override_constants/margin_top = 0
+theme_override_constants/margin_left = 0
+theme_override_constants/margin_bottom = 0
 script = ExtResource( 3 )
 
 [node name="ScrollContainer" type="ScrollContainer" parent="MarginContainer"]
-margin_right = 523.5
-margin_bottom = 288.0
-rect_min_size = Vector2( 523.5, 0 )
+offset_right = 523.5
+offset_bottom = 288.0
+custom_minimum_size = Vector2( 523.5, 0 )
 size_flags_horizontal = 3
 size_flags_vertical = 3
 scroll_vertical = 12
 
 [node name="CreditsContainer" type="VBoxContainer" parent="MarginContainer/ScrollContainer"]
-margin_top = -12.0
-margin_right = 511.5
-margin_bottom = 1288.0
+offset_top = -12.0
+offset_right = 511.5
+offset_bottom = 1288.0
 size_flags_horizontal = 3
 size_flags_vertical = 3
 theme_type_variation = "CreditsContainer"
 
 [node name="Label" type="Label" parent="MarginContainer/ScrollContainer/CreditsContainer"]
-margin_right = 511.0
-margin_bottom = 332.0
-custom_fonts/font = SubResource( 2 )
+offset_right = 511.0
+offset_bottom = 332.0
+theme_override_fonts/font = SubResource( 2 )
 text = "
 
 Juegazo
@@ -60,235 +60,235 @@ valign = 1
 uppercase = true
 
 [node name="Label2" type="Label" parent="MarginContainer/ScrollContainer/CreditsContainer"]
-margin_left = 177.0
-margin_top = 347.0
-margin_right = 333.0
-margin_bottom = 449.0
+offset_left = 177.0
+offset_top = 347.0
+offset_right = 333.0
+offset_bottom = 449.0
 size_flags_horizontal = 4
 size_flags_vertical = 1
-custom_fonts/font = SubResource( 1 )
+theme_override_fonts/font = SubResource( 1 )
 text = "
 Creditos
 "
 
 [node name="HSeparator2" type="HSeparator" parent="MarginContainer/ScrollContainer/CreditsContainer"]
-margin_top = 464.0
-margin_right = 511.0
-margin_bottom = 468.0
+offset_top = 464.0
+offset_right = 511.0
+offset_bottom = 468.0
 
 [node name="Label3" type="Label" parent="MarginContainer/ScrollContainer/CreditsContainer"]
-margin_left = 202.0
-margin_top = 483.0
-margin_right = 308.0
-margin_bottom = 499.0
+offset_left = 202.0
+offset_top = 483.0
+offset_right = 308.0
+offset_bottom = 499.0
 size_flags_horizontal = 4
-custom_fonts/font = SubResource( 3 )
+theme_override_fonts/font = SubResource( 3 )
 text = "Nandú Games"
 uppercase = true
 
 [node name="HSeparator" type="HSeparator" parent="MarginContainer/ScrollContainer/CreditsContainer"]
-margin_top = 514.0
-margin_right = 511.0
-margin_bottom = 518.0
+offset_top = 514.0
+offset_right = 511.0
+offset_bottom = 518.0
 
 [node name="Label8" type="Label" parent="MarginContainer/ScrollContainer/CreditsContainer"]
-margin_left = 193.0
-margin_top = 533.0
-margin_right = 317.0
-margin_bottom = 549.0
+offset_left = 193.0
+offset_top = 533.0
+offset_right = 317.0
+offset_bottom = 549.0
 size_flags_horizontal = 4
-custom_fonts/font = SubResource( 3 )
+theme_override_fonts/font = SubResource( 3 )
 text = "Vicente Muñoz"
 
 [node name="HSeparator10" type="HSeparator" parent="MarginContainer/ScrollContainer/CreditsContainer"]
-margin_top = 564.0
-margin_right = 511.0
-margin_bottom = 564.0
+offset_top = 564.0
+offset_right = 511.0
+offset_bottom = 564.0
 theme_type_variation = "SmallSeparator"
 
 [node name="Label9" type="Label" parent="MarginContainer/ScrollContainer/CreditsContainer"]
-margin_left = 193.0
-margin_top = 579.0
-margin_right = 317.0
-margin_bottom = 595.0
+offset_left = 193.0
+offset_top = 579.0
+offset_right = 317.0
+offset_bottom = 595.0
 size_flags_horizontal = 4
-custom_fonts/font = SubResource( 3 )
+theme_override_fonts/font = SubResource( 3 )
 text = "Tomás Vergara"
 
 [node name="HSeparator11" type="HSeparator" parent="MarginContainer/ScrollContainer/CreditsContainer"]
-margin_top = 610.0
-margin_right = 511.0
-margin_bottom = 610.0
+offset_top = 610.0
+offset_right = 511.0
+offset_bottom = 610.0
 theme_type_variation = "SmallSeparator"
 
 [node name="Label10" type="Label" parent="MarginContainer/ScrollContainer/CreditsContainer"]
-margin_left = 164.0
-margin_top = 625.0
-margin_right = 346.0
-margin_bottom = 679.0
+offset_left = 164.0
+offset_top = 625.0
+offset_right = 346.0
+offset_bottom = 679.0
 size_flags_horizontal = 4
-custom_fonts/font = SubResource( 3 )
+theme_override_fonts/font = SubResource( 3 )
 text = "Cristian Galleguillos
 
 "
 
 [node name="HSeparator12" type="HSeparator" parent="MarginContainer/ScrollContainer/CreditsContainer"]
-margin_top = 694.0
-margin_right = 511.0
-margin_bottom = 698.0
+offset_top = 694.0
+offset_right = 511.0
+offset_bottom = 698.0
 
 [node name="Label7" type="Label" parent="MarginContainer/ScrollContainer/CreditsContainer"]
-margin_left = 225.0
-margin_top = 713.0
-margin_right = 285.0
-margin_bottom = 729.0
+offset_left = 225.0
+offset_top = 713.0
+offset_right = 285.0
+offset_bottom = 729.0
 size_flags_horizontal = 4
-custom_fonts/font = SubResource( 3 )
-text = "Musica"
+theme_override_fonts/font = SubResource( 3 )
+text = "Música"
 uppercase = true
 
 [node name="HSeparator6" type="HSeparator" parent="MarginContainer/ScrollContainer/CreditsContainer"]
-margin_top = 744.0
-margin_right = 511.0
-margin_bottom = 748.0
+offset_top = 744.0
+offset_right = 511.0
+offset_bottom = 748.0
 
 [node name="Label5" type="Label" parent="MarginContainer/ScrollContainer/CreditsContainer"]
-margin_left = 194.0
-margin_top = 763.0
-margin_right = 316.0
-margin_bottom = 779.0
+offset_left = 194.0
+offset_top = 763.0
+offset_right = 316.0
+offset_bottom = 779.0
 size_flags_horizontal = 4
-custom_fonts/font = SubResource( 3 )
+theme_override_fonts/font = SubResource( 3 )
 text = "Diego Musalem"
 
 [node name="HSeparator7" type="HSeparator" parent="MarginContainer/ScrollContainer/CreditsContainer"]
-margin_top = 794.0
-margin_right = 511.0
-margin_bottom = 794.0
+offset_top = 794.0
+offset_right = 511.0
+offset_bottom = 794.0
 theme_type_variation = "SmallSeparator"
 
 [node name="Label6" type="Label" parent="MarginContainer/ScrollContainer/CreditsContainer"]
-margin_left = 193.0
-margin_top = 809.0
-margin_right = 317.0
-margin_bottom = 863.0
+offset_left = 193.0
+offset_top = 809.0
+offset_right = 317.0
+offset_bottom = 863.0
 size_flags_horizontal = 4
-custom_fonts/font = SubResource( 3 )
+theme_override_fonts/font = SubResource( 3 )
 text = "Vicente Muñoz
 
 "
 
 [node name="HSeparator8" type="HSeparator" parent="MarginContainer/ScrollContainer/CreditsContainer"]
-margin_top = 878.0
-margin_right = 511.0
-margin_bottom = 882.0
+offset_top = 878.0
+offset_right = 511.0
+offset_bottom = 882.0
 
 [node name="Label11" type="Label" parent="MarginContainer/ScrollContainer/CreditsContainer"]
-margin_left = 146.0
-margin_top = 897.0
-margin_right = 364.0
-margin_bottom = 913.0
+offset_left = 187.0
+offset_top = 897.0
+offset_right = 323.0
+offset_bottom = 913.0
 size_flags_horizontal = 4
-custom_fonts/font = SubResource( 3 )
-text = "Especial agradecimiento"
+theme_override_fonts/font = SubResource( 3 )
+text = "Agradecimiento"
 uppercase = true
 
 [node name="HSeparator13" type="HSeparator" parent="MarginContainer/ScrollContainer/CreditsContainer"]
-margin_top = 928.0
-margin_right = 511.0
-margin_bottom = 932.0
+offset_top = 928.0
+offset_right = 511.0
+offset_bottom = 932.0
 
 [node name="Label12" type="Label" parent="MarginContainer/ScrollContainer/CreditsContainer"]
-margin_left = 193.0
-margin_top = 947.0
-margin_right = 317.0
-margin_bottom = 1001.0
+offset_left = 193.0
+offset_top = 947.0
+offset_right = 317.0
+offset_bottom = 1001.0
 size_flags_horizontal = 4
-custom_fonts/font = SubResource( 3 )
+theme_override_fonts/font = SubResource( 3 )
 text = "Joaquín Muñoz
 
 "
 
 [node name="HSeparator16" type="HSeparator" parent="MarginContainer/ScrollContainer/CreditsContainer"]
-margin_top = 1016.0
-margin_right = 511.0
-margin_bottom = 1020.0
+offset_top = 1016.0
+offset_right = 511.0
+offset_bottom = 1020.0
 
 [node name="Label15" type="Label" parent="MarginContainer/ScrollContainer/CreditsContainer"]
-margin_left = 222.0
-margin_top = 1035.0
-margin_right = 288.0
-margin_bottom = 1051.0
+offset_left = 222.0
+offset_top = 1035.0
+offset_right = 288.0
+offset_bottom = 1051.0
 size_flags_horizontal = 4
-custom_fonts/font = SubResource( 3 )
+theme_override_fonts/font = SubResource( 3 )
 text = "Testers"
 uppercase = true
 
 [node name="HSeparator17" type="HSeparator" parent="MarginContainer/ScrollContainer/CreditsContainer"]
-margin_top = 1066.0
-margin_right = 511.0
-margin_bottom = 1070.0
+offset_top = 1066.0
+offset_right = 511.0
+offset_bottom = 1070.0
 
 [node name="Label16" type="Label" parent="MarginContainer/ScrollContainer/CreditsContainer"]
-margin_left = 196.0
-margin_top = 1085.0
-margin_right = 314.0
-margin_bottom = 1101.0
+offset_left = 196.0
+offset_top = 1085.0
+offset_right = 314.0
+offset_bottom = 1101.0
 size_flags_horizontal = 4
-custom_fonts/font = SubResource( 3 )
+theme_override_fonts/font = SubResource( 3 )
 text = "Ignacio Rivas"
 
 [node name="HSeparator14" type="HSeparator" parent="MarginContainer/ScrollContainer/CreditsContainer"]
-margin_top = 1116.0
-margin_right = 511.0
-margin_bottom = 1116.0
+offset_top = 1116.0
+offset_right = 511.0
+offset_bottom = 1116.0
 theme_type_variation = "SmallSeparator"
 
 [node name="Label14" type="Label" parent="MarginContainer/ScrollContainer/CreditsContainer"]
-margin_left = 175.0
-margin_top = 1131.0
-margin_right = 335.0
-margin_bottom = 1147.0
+offset_left = 175.0
+offset_top = 1131.0
+offset_right = 335.0
+offset_bottom = 1147.0
 size_flags_horizontal = 4
-custom_fonts/font = SubResource( 3 )
+theme_override_fonts/font = SubResource( 3 )
 text = "Maximiliano Muñoz"
 
 [node name="HSeparator15" type="HSeparator" parent="MarginContainer/ScrollContainer/CreditsContainer"]
-margin_top = 1162.0
-margin_right = 511.0
-margin_bottom = 1162.0
+offset_top = 1162.0
+offset_right = 511.0
+offset_bottom = 1162.0
 theme_type_variation = "SmallSeparator"
 
 [node name="Label13" type="Label" parent="MarginContainer/ScrollContainer/CreditsContainer"]
-margin_left = 173.0
-margin_top = 1177.0
-margin_right = 337.0
-margin_bottom = 1231.0
+offset_left = 173.0
+offset_top = 1177.0
+offset_right = 337.0
+offset_bottom = 1231.0
 size_flags_horizontal = 4
-custom_fonts/font = SubResource( 3 )
+theme_override_fonts/font = SubResource( 3 )
 text = "Pedro Astaburuaga
 
 "
 
 [node name="HSeparator9" type="HSeparator" parent="MarginContainer/ScrollContainer/CreditsContainer"]
-margin_top = 1246.0
-margin_right = 511.0
-margin_bottom = 1250.0
+offset_top = 1246.0
+offset_right = 511.0
+offset_bottom = 1250.0
 
 [node name="Label4" type="Label" parent="MarginContainer/ScrollContainer/CreditsContainer"]
-margin_left = 226.0
-margin_top = 1265.0
-margin_right = 284.0
-margin_bottom = 1281.0
+offset_left = 226.0
+offset_top = 1265.0
+offset_right = 284.0
+offset_bottom = 1281.0
 size_flags_horizontal = 4
-custom_fonts/font = SubResource( 3 )
+theme_override_fonts/font = SubResource( 3 )
 text = "Assets"
 uppercase = true
 
 [node name="HSeparator3" type="HSeparator" parent="MarginContainer/ScrollContainer/CreditsContainer"]
-margin_top = 1296.0
-margin_right = 511.0
-margin_bottom = 1300.0
+offset_top = 1296.0
+offset_right = 511.0
+offset_bottom = 1300.0
 
 [node name="Player_menu" parent="." instance=ExtResource( 4 )]
 visible = false

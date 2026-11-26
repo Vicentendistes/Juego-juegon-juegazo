@@ -1,13 +1,14 @@
 [remap]
 
 importer="wav"
-type="AudioStreamSample"
-path="res://.import/Finalmente.wav-053a44b19a657ca99aada2ce02083613.sample"
+type="AudioStreamWAV"
+uid="uid://iseousrprsya"
+path="res://.godot/imported/Finalmente.wav-053a44b19a657ca99aada2ce02083613.sample"
 
 [deps]
 
 source_file="res://assets/Finalmente.wav"
-dest_files=[ "res://.import/Finalmente.wav-053a44b19a657ca99aada2ce02083613.sample" ]
+dest_files=["res://.godot/imported/Finalmente.wav-053a44b19a657ca99aada2ce02083613.sample"]
 
 [params]
 

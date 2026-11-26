@@ -3,7 +3,7 @@
 [ext_resource path="res://scenes/scripts/deadzone.gd" type="Script" id=1]
 
 [sub_resource type="RectangleShape2D" id=28]
-extents = Vector2( 2112, 88 )
+size = Vector2( 2112, 88 )
 
 [node name="Respawn" type="Area2D"]
 position = Vector2( 8, 0 )

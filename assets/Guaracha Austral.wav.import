@@ -1,13 +1,14 @@
 [remap]
 
 importer="wav"
-type="AudioStreamSample"
-path="res://.import/Guaracha Austral.wav-de6cee28d3597ddb16156bc75634c03b.sample"
+type="AudioStreamWAV"
+uid="uid://ce41k6mw16kbb"
+path="res://.godot/imported/Guaracha Austral.wav-de6cee28d3597ddb16156bc75634c03b.sample"
 
 [deps]
 
 source_file="res://assets/Guaracha Austral.wav"
-dest_files=[ "res://.import/Guaracha Austral.wav-de6cee28d3597ddb16156bc75634c03b.sample" ]
+dest_files=["res://.godot/imported/Guaracha Austral.wav-de6cee28d3597ddb16156bc75634c03b.sample"]
 
 [params]
 

@@ -1,7 +1,7 @@
-extends KinematicBody2D
+extends CharacterBody2D
 
 #variables
-var velocity = Vector2()
+var vel = Vector2()
 var timer = 0
 var timer2 = 0
 var left_floor = false
@@ -16,11 +16,11 @@ var IMPULSE = 20
 var FORCE = 20
 var JUMP_TIME = 0.13
 
-onready var respawn = global_position
-onready var zone = $Area2D
-onready var pivot = $Pivot
-onready var anim_tree = $AnimationTree
-onready var playback = anim_tree.get("parameters/playback")
+@onready var respawn = global_position
+@onready var zone = $Area2D
+@onready var pivot = $Pivot
+@onready var anim_tree = $AnimationTree
+@onready var playback = anim_tree.get("parameters/playback")
 
 func _ready():
 	#activate input
@@ -30,13 +30,16 @@ func _ready():
 	#play animation tree
 	anim_tree.active = true
 	#connects Area2D of imantado
-	zone.connect("body_entered", self, "_on_Area2D_body_entered")
-	zone.connect("body_exited", self, "_on_Area2D_body_exited")
+	zone.connect("body_entered", Callable(self, "_on_Area2D_body_entered"))
+	zone.connect("body_exited", Callable(self, "_on_Area2D_body_exited"))
 
 
 func _physics_process(delta):
 	#==================================[BASIC CONTROLS]=========================================
-	velocity = move_and_slide(velocity, Vector2.UP)
+	set_velocity(vel)
+	set_up_direction(Vector2.UP)
+	move_and_slide()
+	vel = vel
 	#velocity = move_and_slide(velocity, Vector2.UP, false, 4, PI/4, false)
 	
 	#right and left movements
@@ -109,7 +112,7 @@ func _physics_process(delta):
 			iman.interact = true
 	#==========================================[COLLISION]=========================================
 	#colitions with Imantado after calling move_and_slide()
-	for index in get_slide_count():
+	for index in get_slide_collision_count():
 		var collision = get_slide_collision(index)
 		if collision.collider.is_in_group("imantado"):
 			var difference = collision.collider.global_position.y - global_position.y
@@ -174,7 +177,7 @@ func spike():
 	$dead.emitting = true
 	pivot.hide()
 	$Area2D.hide()
-	yield(get_tree().create_timer(1.0), "timeout")
+	await get_tree().create_timer(1.0).timeout
 	SceneTransition.reload_current_scene()
 	
 func restart():

@@ -1,204 +1,191 @@
-[gd_scene load_steps=16 format=2]
+[gd_scene load_steps=16 format=3 uid="uid://b7iskuj2pdyd"]
 
-[ext_resource path="res://resources/new_theme.tres" type="Theme" id=1]
-[ext_resource path="res://ui/main_menu.gd" type="Script" id=2]
-[ext_resource path="res://fonts/Pizel.ttf" type="DynamicFontData" id=3]
-[ext_resource path="res://scenes/player/charlie_menu.tscn" type="PackedScene" id=4]
-[ext_resource path="res://assets/Glacial-mountains-parallax-background_vnitti/Layers/clouds_mg_2.png" type="Texture" id=5]
-[ext_resource path="res://assets/Glacial-mountains-parallax-background_vnitti/Layers/glacial_mountains_lightened.png" type="Texture" id=6]
-[ext_resource path="res://assets/Glacial-mountains-parallax-background_vnitti/Layers/sky_lightened.png" type="Texture" id=7]
-[ext_resource path="res://assets/Glacial-mountains-parallax-background_vnitti/Layers/clouds_mg_3.png" type="Texture" id=8]
-[ext_resource path="res://assets/Glacial-mountains-parallax-background_vnitti/Layers/clouds_bg.png" type="Texture" id=9]
-[ext_resource path="res://assets/Glacial-mountains-parallax-background_vnitti/Layers/clouds_mg_1_lightened.png" type="Texture" id=10]
-[ext_resource path="res://assets/Glacial-mountains-parallax-background_vnitti/Layers/cloud_lonely.png" type="Texture" id=11]
-[ext_resource path="res://scenes/scripts/ParallaxLayer6.gd" type="Script" id=12]
-[ext_resource path="res://scenes/scripts/ParallaxLayer5.gd" type="Script" id=13]
-[ext_resource path="res://scenes/scripts/cloud_layer.gd" type="Script" id=14]
+[ext_resource type="Theme" uid="uid://sk7y31jihbvs" path="res://resources/new_theme.tres" id="1"]
+[ext_resource type="Script" path="res://ui/main_menu.gd" id="2"]
+[ext_resource type="FontFile" uid="uid://bt2wbsl3uivl8" path="res://fonts/Pizel.ttf" id="3"]
+[ext_resource type="PackedScene" uid="uid://d12bxbhw47iwb" path="res://scenes/player/charlie_menu.tscn" id="4"]
+[ext_resource type="Texture2D" uid="uid://cmaw4n518hp2e" path="res://assets/Glacial-mountains-parallax-background_vnitti/Layers/clouds_mg_2.png" id="5"]
+[ext_resource type="Texture2D" uid="uid://chu744nfbjqii" path="res://assets/Glacial-mountains-parallax-background_vnitti/Layers/glacial_mountains_lightened.png" id="6"]
+[ext_resource type="Texture2D" uid="uid://d555jjtaxeqq" path="res://assets/Glacial-mountains-parallax-background_vnitti/Layers/sky_lightened.png" id="7"]
+[ext_resource type="Texture2D" uid="uid://chhyyylaidsph" path="res://assets/Glacial-mountains-parallax-background_vnitti/Layers/clouds_mg_3.png" id="8"]
+[ext_resource type="Texture2D" uid="uid://devj0o5r5ei5o" path="res://assets/Glacial-mountains-parallax-background_vnitti/Layers/clouds_bg.png" id="9"]
+[ext_resource type="Texture2D" uid="uid://bp5mgaebbga34" path="res://assets/Glacial-mountains-parallax-background_vnitti/Layers/clouds_mg_1_lightened.png" id="10"]
+[ext_resource type="Texture2D" uid="uid://15ys6xfdr0th" path="res://assets/Glacial-mountains-parallax-background_vnitti/Layers/cloud_lonely.png" id="11"]
+[ext_resource type="Script" path="res://scenes/scripts/ParallaxLayer6.gd" id="12"]
+[ext_resource type="Script" path="res://scenes/scripts/ParallaxLayer5.gd" id="13"]
+[ext_resource type="Script" path="res://scenes/scripts/cloud_layer.gd" id="14"]
 
-[sub_resource type="DynamicFont" id=1]
-size = 32
-font_data = ExtResource( 3 )
+[sub_resource type="FontFile" id="1"]
+fallbacks = Array[Font]([ExtResource("3")])
+cache/0/16/0/ascent = 0.0
+cache/0/16/0/descent = 0.0
+cache/0/16/0/underline_position = 0.0
+cache/0/16/0/underline_thickness = 0.0
+cache/0/16/0/scale = 1.0
+cache/0/16/0/kerning_overrides/16/0 = Vector2(0, 0)
 
 [node name="MainMenu" type="MarginContainer"]
-pause_mode = 2
+process_mode = 3
+anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
-theme = ExtResource( 1 )
-script = ExtResource( 2 )
+theme = ExtResource("1")
+script = ExtResource("2")
 
 [node name="HBoxContainer" type="HBoxContainer" parent="."]
-margin_left = 25.0
-margin_top = 25.0
-margin_right = 487.0
-margin_bottom = 263.0
+layout_mode = 2
 
 [node name="CenterContainer" type="CenterContainer" parent="HBoxContainer"]
-margin_right = 229.0
-margin_bottom = 238.0
+layout_mode = 2
 size_flags_horizontal = 3
 
-[node name="player" parent="HBoxContainer/CenterContainer" instance=ExtResource( 4 )]
-position = Vector2( 102, 123 )
-scale = Vector2( 0.7, 0.7 )
+[node name="player" parent="HBoxContainer/CenterContainer" instance=ExtResource("4")]
+position = Vector2(102, 123)
+scale = Vector2(0.7, 0.7)
 
 [node name="VBoxContainer" type="VBoxContainer" parent="HBoxContainer"]
-margin_left = 233.0
-margin_top = 30.0
-margin_right = 462.0
-margin_bottom = 207.0
+layout_mode = 2
 size_flags_horizontal = 3
 size_flags_vertical = 6
 
 [node name="Label" type="Label" parent="HBoxContainer/VBoxContainer"]
-margin_right = 229.0
-margin_bottom = 32.0
-custom_fonts/font = SubResource( 1 )
+layout_mode = 2
+theme_override_fonts/font = SubResource("1")
 text = "JUEGAZO"
-align = 1
 
 [node name="Play" type="Button" parent="HBoxContainer/VBoxContainer"]
 unique_name_in_owner = true
-margin_top = 37.0
-margin_right = 229.0
-margin_bottom = 61.0
+layout_mode = 2
 text = "Jugar"
 
 [node name="Settings" type="Button" parent="HBoxContainer/VBoxContainer"]
 unique_name_in_owner = true
-margin_top = 66.0
-margin_right = 229.0
-margin_bottom = 90.0
+layout_mode = 2
 text = "Ajustes"
 
 [node name="Credits" type="Button" parent="HBoxContainer/VBoxContainer"]
 unique_name_in_owner = true
-margin_top = 95.0
-margin_right = 229.0
-margin_bottom = 119.0
+layout_mode = 2
 text = "Creditos"
 
 [node name="Exit" type="Button" parent="HBoxContainer/VBoxContainer"]
 unique_name_in_owner = true
-margin_top = 124.0
-margin_right = 229.0
-margin_bottom = 148.0
+layout_mode = 2
 text = "Salir"
 
 [node name="Delete" type="Button" parent="HBoxContainer/VBoxContainer"]
 unique_name_in_owner = true
-margin_left = 54.0
-margin_top = 153.0
-margin_right = 174.0
-margin_bottom = 177.0
+visible = false
+layout_mode = 2
 size_flags_horizontal = 4
 size_flags_vertical = 0
 text = "Borrar Datos"
 
 [node name="ParallaxBackground" type="ParallaxBackground" parent="."]
-offset = Vector2( -2.5, 1 )
-scale = Vector2( 3.5, 3.5 )
-transform = Transform2D( 3.5, 0, 0, 3.5, -2.5, 1 )
+offset = Vector2(-2.5, 1)
+scale = Vector2(3.5, 3.5)
+transform = Transform2D(3.5, 0, 0, 3.5, -2.5, 1)
 
 [node name="ParallaxLayer0" type="ParallaxLayer" parent="ParallaxBackground"]
-position = Vector2( 0, 0.8 )
-motion_scale = Vector2( 0, 0 )
-motion_mirroring = Vector2( 384, 0 )
+position = Vector2(0, 0.8)
+motion_scale = Vector2(0, 0)
+motion_mirroring = Vector2(384, 0)
 
-[node name="Sprite" type="Sprite" parent="ParallaxBackground/ParallaxLayer0"]
-position = Vector2( 0, -160 )
-texture = ExtResource( 7 )
+[node name="Sprite2D" type="Sprite2D" parent="ParallaxBackground/ParallaxLayer0"]
+position = Vector2(0, -160)
+texture = ExtResource("7")
 centered = false
 
-[node name="Sprite2" type="Sprite" parent="ParallaxBackground/ParallaxLayer0"]
-position = Vector2( 384, -160 )
-texture = ExtResource( 7 )
+[node name="Sprite2" type="Sprite2D" parent="ParallaxBackground/ParallaxLayer0"]
+position = Vector2(384, -160)
+texture = ExtResource("7")
 centered = false
 
 [node name="ParallaxLayer1" type="ParallaxLayer" parent="ParallaxBackground"]
-motion_scale = Vector2( 0, 0 )
-motion_mirroring = Vector2( 384, 0 )
-script = ExtResource( 14 )
+motion_scale = Vector2(0, 0)
+motion_mirroring = Vector2(384, 0)
+script = ExtResource("14")
 
-[node name="Sprite" type="Sprite" parent="ParallaxBackground/ParallaxLayer1"]
-position = Vector2( 0, -96 )
-texture = ExtResource( 9 )
+[node name="Sprite2D" type="Sprite2D" parent="ParallaxBackground/ParallaxLayer1"]
+position = Vector2(0, -96)
+texture = ExtResource("9")
 centered = false
 
-[node name="Sprite2" type="Sprite" parent="ParallaxBackground/ParallaxLayer1"]
-position = Vector2( 384, -96 )
-texture = ExtResource( 9 )
+[node name="Sprite2" type="Sprite2D" parent="ParallaxBackground/ParallaxLayer1"]
+position = Vector2(384, -96)
+texture = ExtResource("9")
 centered = false
 
 [node name="ParallaxLayer2" type="ParallaxLayer" parent="ParallaxBackground"]
-motion_scale = Vector2( 0.1, 0 )
-motion_mirroring = Vector2( 384, 0 )
+motion_scale = Vector2(0.1, 0)
+motion_mirroring = Vector2(384, 0)
 
-[node name="Sprite" type="Sprite" parent="ParallaxBackground/ParallaxLayer2"]
-position = Vector2( 0, -80 )
-texture = ExtResource( 6 )
+[node name="Sprite2D" type="Sprite2D" parent="ParallaxBackground/ParallaxLayer2"]
+position = Vector2(0, -80)
+texture = ExtResource("6")
 centered = false
 
-[node name="Sprite2" type="Sprite" parent="ParallaxBackground/ParallaxLayer2"]
-position = Vector2( 384, -80 )
-texture = ExtResource( 6 )
+[node name="Sprite2" type="Sprite2D" parent="ParallaxBackground/ParallaxLayer2"]
+position = Vector2(384, -80)
+texture = ExtResource("6")
 centered = false
 
 [node name="ParallaxLayer3" type="ParallaxLayer" parent="ParallaxBackground"]
-motion_scale = Vector2( 0.2, 0 )
-motion_mirroring = Vector2( 384, 0 )
+motion_scale = Vector2(0.2, 0)
+motion_mirroring = Vector2(384, 0)
 
-[node name="Sprite" type="Sprite" parent="ParallaxBackground/ParallaxLayer3"]
-position = Vector2( 0, -160 )
-texture = ExtResource( 11 )
+[node name="Sprite2D" type="Sprite2D" parent="ParallaxBackground/ParallaxLayer3"]
+position = Vector2(0, -160)
+texture = ExtResource("11")
 centered = false
 
-[node name="Sprite2" type="Sprite" parent="ParallaxBackground/ParallaxLayer3"]
-position = Vector2( 384, -160 )
-texture = ExtResource( 11 )
+[node name="Sprite2" type="Sprite2D" parent="ParallaxBackground/ParallaxLayer3"]
+position = Vector2(384, -160)
+texture = ExtResource("11")
 centered = false
 
 [node name="ParallaxLayer4" type="ParallaxLayer" parent="ParallaxBackground"]
-motion_scale = Vector2( 0.2, 0 )
-motion_mirroring = Vector2( 384, 0 )
+motion_scale = Vector2(0.2, 0)
+motion_mirroring = Vector2(384, 0)
 
-[node name="Sprite" type="Sprite" parent="ParallaxBackground/ParallaxLayer4"]
-position = Vector2( 0, -88 )
-texture = ExtResource( 8 )
+[node name="Sprite2D" type="Sprite2D" parent="ParallaxBackground/ParallaxLayer4"]
+position = Vector2(0, -88)
+texture = ExtResource("8")
 centered = false
 
-[node name="Sprite2" type="Sprite" parent="ParallaxBackground/ParallaxLayer4"]
-position = Vector2( 384, -88 )
-texture = ExtResource( 8 )
+[node name="Sprite2" type="Sprite2D" parent="ParallaxBackground/ParallaxLayer4"]
+position = Vector2(384, -88)
+texture = ExtResource("8")
 centered = false
 
 [node name="ParallaxLayer5" type="ParallaxLayer" parent="ParallaxBackground"]
-motion_scale = Vector2( 0.4, 0 )
-motion_mirroring = Vector2( 384, 0 )
-script = ExtResource( 13 )
+motion_scale = Vector2(0.4, 0)
+motion_mirroring = Vector2(384, 0)
+script = ExtResource("13")
 
-[node name="Sprite" type="Sprite" parent="ParallaxBackground/ParallaxLayer5"]
-position = Vector2( 0, -72 )
-texture = ExtResource( 5 )
+[node name="Sprite2D" type="Sprite2D" parent="ParallaxBackground/ParallaxLayer5"]
+position = Vector2(0, -72)
+texture = ExtResource("5")
 centered = false
 
-[node name="Sprite2" type="Sprite" parent="ParallaxBackground/ParallaxLayer5"]
-position = Vector2( 384, -72 )
-texture = ExtResource( 5 )
+[node name="Sprite2" type="Sprite2D" parent="ParallaxBackground/ParallaxLayer5"]
+position = Vector2(384, -72)
+texture = ExtResource("5")
 centered = false
 
 [node name="ParallaxLayer6" type="ParallaxLayer" parent="ParallaxBackground"]
-motion_scale = Vector2( 0.7, 0 )
-motion_mirroring = Vector2( 384, 0 )
-script = ExtResource( 12 )
+motion_scale = Vector2(0.7, 0)
+motion_mirroring = Vector2(384, 0)
+script = ExtResource("12")
 
-[node name="Sprite" type="Sprite" parent="ParallaxBackground/ParallaxLayer6"]
-position = Vector2( 0, -72 )
+[node name="Sprite2D" type="Sprite2D" parent="ParallaxBackground/ParallaxLayer6"]
 z_index = 3
-texture = ExtResource( 10 )
+position = Vector2(0, -72)
+texture = ExtResource("10")
 centered = false
 
-[node name="Sprite2" type="Sprite" parent="ParallaxBackground/ParallaxLayer6"]
-position = Vector2( 384, -72 )
+[node name="Sprite2" type="Sprite2D" parent="ParallaxBackground/ParallaxLayer6"]
 z_index = 3
-texture = ExtResource( 10 )
+position = Vector2(384, -72)
+texture = ExtResource("10")
 centered = false

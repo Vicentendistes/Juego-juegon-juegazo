@@ -1,13 +1,14 @@
 [remap]
 
 importer="wav"
-type="AudioStreamSample"
-path="res://.import/8bit.wav-226d6d238750c4f083dd11d4a469520a.sample"
+type="AudioStreamWAV"
+uid="uid://chd1g2dmrytk1"
+path="res://.godot/imported/8bit.wav-226d6d238750c4f083dd11d4a469520a.sample"
 
 [deps]
 
 source_file="res://assets/8bit.wav"
-dest_files=[ "res://.import/8bit.wav-226d6d238750c4f083dd11d4a469520a.sample" ]
+dest_files=["res://.godot/imported/8bit.wav-226d6d238750c4f083dd11d4a469520a.sample"]
 
 [params]
 
