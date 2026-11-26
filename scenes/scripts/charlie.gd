@@ -1,7 +1,6 @@
 extends CharacterBody2D
 
 #variables
-var vel = Vector2()
 var timer = 0
 var timer2 = 0
 var left_floor = false
@@ -36,11 +35,7 @@ func _ready():
 
 func _physics_process(delta):
 	#==================================[BASIC CONTROLS]=========================================
-	set_velocity(vel)
-	set_up_direction(Vector2.UP)
 	move_and_slide()
-	vel = vel
-	#velocity = move_and_slide(velocity, Vector2.UP, false, 4, PI/4, false)
 	
 	#right and left movements
 	var move_input = Input.get_axis("move_left", "move_right")
@@ -114,23 +109,11 @@ func _physics_process(delta):
 	#colitions with Imantado after calling move_and_slide()
 	for index in get_slide_collision_count():
 		var collision = get_slide_collision(index)
-		if collision.collider.is_in_group("imantado"):
-			var difference = collision.collider.global_position.y - global_position.y
-			
-			if  difference > 7 + collision.collider.height and collision.collider.velocity.y < 400:
-				#print("arriba")
-				collision.collider.push(-collision.normal * velocity.length(), "y")
-				
-			elif difference < -(7 + collision.collider.height):
-				#print("abajo")
-				#collision.collider.push(-collision.normal * IMPULSE, "x")
-				pass
-			else:
-				#print("en medio")
-				#collision.collider.push(-collision.normal * IMPULSE, "x")
-				pass
-		#if collision.collider.is_in_group("bodies"):
-		#	collision.collider.apply_central_impulse(-collision.normal * IMPULSE) #RigidBod
+		var collider = collision.get_collider()
+		if collider != null and collider.is_in_group("imantado"):
+			var difference = collider.global_position.y - global_position.y
+			if difference > 7 + collider.height and collider.velocity.y < 400:
+				collider.push(-collision.get_normal() * velocity.length(), "y")
 		
 	
 	#========================================[ANIMATIONS]=======================================

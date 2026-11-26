@@ -5,8 +5,9 @@ func change_scene_to_file(target: String) -> void:
 	Global.respawn = null
 	$AnimationPlayer.play("dissolve")
 	await $AnimationPlayer.animation_finished
-	if not scene.change_scene_to_file(target):
-		pass
+	var result := scene.change_scene_to_file(target)
+	if result != OK:
+		push_error("No se pudo abrir %s: %s" % [target, error_string(result)])
 	$AnimationPlayer.play_backwards("dissolve")
 
 func reload_current_scene() -> void:
