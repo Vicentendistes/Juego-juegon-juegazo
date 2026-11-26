@@ -14,9 +14,8 @@
 [ext_resource path="res://assets/Glacial-mountains-parallax-background_vnitti/Layers/clouds_mg_2.png" type="Texture2D" id=12]
 [ext_resource path="res://fonts/Pizel.ttf" type="FontFile" id=13]
 
-[sub_resource type="FontFile" id=1]
-size = 32
-font_data = ExtResource( 13 )
+[sub_resource type="FontVariation" id=1]
+base_font = ExtResource( 13 )
 
 [node name="Settings" type="MarginContainer"]
 anchor_right = 1.0
@@ -38,9 +37,10 @@ theme_override_constants/separation = 15
 offset_right = 170.0
 offset_bottom = 32.0
 theme_override_fonts/font = SubResource( 1 )
+theme_override_font_sizes/font_size = 32
 text = "Ajustes"
-align = 1
-valign = 1
+horizontal_alignment = 1
+vertical_alignment = 1
 
 [node name="HBoxContainer" type="HBoxContainer" parent="VBoxContainer"]
 offset_top = 47.0

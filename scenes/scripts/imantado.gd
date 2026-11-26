@@ -8,36 +8,32 @@ class_name Imantado
 @onready var pivot = $Pivot
 
 
-@onready var shape_dimentions = collision_shape_2d.shape.get_size()
+@onready var shape_dimentions = collision_shape_2d.shape.get_size() * 0.5
 @onready var width = shape_dimentions.x * self.scale.x
 @onready var height = shape_dimentions.y * self.scale.y
 @onready var ACCELERATION = 300*self.scale.x * self.scale.y + 200
 @onready var interact = false
 
-var vel = Vector2()
 var IMPULSE = 40
 var GRAVITY = 10
 
 
 func _physics_process(delta):
 	#move and slide
-	set_velocity(vel)
-	set_up_direction(Vector2.UP)
 	move_and_slide()
-	vel = vel
 	
 	#more drag when not interacting or when is on floor
 	if not interact:
-		vel.x = move_toward(vel.x, 0, ACCELERATION*delta)
+		velocity.x = move_toward(velocity.x, 0, ACCELERATION*delta)
 	else:
 		if is_on_floor():
-			vel.x = move_toward(vel.x, 0, ACCELERATION*delta)
+			velocity.x = move_toward(velocity.x, 0, ACCELERATION*delta)
 		else:
-			vel.x = move_toward(vel.x, 0, ACCELERATION*0.5*delta)
+			velocity.x = move_toward(velocity.x, 0, ACCELERATION*0.5*delta)
 	
 	#dust particles emitting conditions
-	if is_on_floor() and abs(vel.x)>50:
-		if vel.x>0:
+	if is_on_floor() and abs(velocity.x)>50:
+		if velocity.x>0:
 			pivot.scale.x = 1
 		else:
 			pivot.scale.x = -1
@@ -46,8 +42,8 @@ func _physics_process(delta):
 		dust.emitting = false 
 			
 	#solve multiples player hits from above
-	if vel.y < 500:
-		vel.y +=  GRAVITY
+	if velocity.y < 500:
+		velocity.y +=  GRAVITY
 		
 	#collitions
 	for index in get_slide_collision_count():
@@ -67,11 +63,11 @@ func _physics_process(delta):
 #auxiliar function collitions
 func push(vector, t):
 	if t=="x":
-		vel.x += vector.x
+		velocity.x += vector.x
 	if t=="y":
-		vel.y += vector.y
+		velocity.y += vector.y
 	if t=="xy":
-		vel += vector
+		velocity += vector
 		
 
 	

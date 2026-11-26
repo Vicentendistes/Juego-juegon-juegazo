@@ -17,7 +17,7 @@
 
 [sub_resource type="CapsuleShape2D" id=23]
 radius = 5.0
-height = 5.9
+height = 15.9
 
 [sub_resource type="Animation" id=2]
 length = 0.001
@@ -299,7 +299,7 @@ color = Color( 0, 0.929412, 1, 1 )
 color_ramp = SubResource( 25 )
 
 [node name="Charlie" type="CharacterBody2D" groups=["Player"]]
-collision_mask = 0
+collision_mask = 3
 script = ExtResource( 2 )
 
 [node name="ParallaxBackground" type="ParallaxBackground" parent="."]

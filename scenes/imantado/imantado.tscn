@@ -9,11 +9,11 @@
 [sub_resource type="ShaderMaterial" id=3]
 resource_local_to_scene = true
 shader = ExtResource( 5 )
-shader_param/aura_width = 5.0
-shader_param/aura_color = Color( 0, 0.929412, 1, 1 )
+shader_parameter/aura_width = 5.0
+shader_parameter/aura_color = Color( 0, 0.929412, 1, 1 )
 
 [sub_resource type="RectangleShape2D" id=1]
-size = Vector2( 15.9, 15.95 )
+size = Vector2( 31.8, 31.9 )
 
 [node name="Imantado" type="CharacterBody2D" groups=["imantado"]]
 collision_layer = 2
