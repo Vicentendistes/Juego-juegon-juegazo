@@ -1,21 +1,9 @@
-[gd_scene load_steps=8 format=2]
+[gd_scene load_steps=7 format=2]
 
 [ext_resource path="res://scenes/scripts/Iman_tex.gd" type="Script" id=1]
 [ext_resource path="res://assets/Varios/Imantado Tierra v2.png" type="Texture2D" id=2]
 [ext_resource path="res://scenes/scripts/imantado.gd" type="Script" id=3]
 [ext_resource path="res://shaders/imantado.gdshader" type="Shader" id=4]
-
-[sub_resource type="ParticleProcessMaterial" id=3]
-flag_disable_z = true
-direction = Vector3( 0, -1, 0 )
-spread = 20.0
-gravity = Vector3( 0, 250, 0 )
-initial_velocity = 100.0
-orbit_velocity = 0.0
-orbit_velocity_random = 0.0
-scale = 2.5
-scale_random = 0.5
-color = Color( 0.486275, 0.396078, 0.309804, 1 )
 
 [sub_resource type="ShaderMaterial" id=4]
 resource_local_to_scene = true
@@ -33,14 +21,21 @@ script = ExtResource( 3 )
 
 [node name="Pivot" type="Node2D" parent="."]
 
-[node name="Dust" type="GPUParticles2D" parent="Pivot"]
+[node name="Dust" type="CPUParticles2D" parent="Pivot"]
 position = Vector2( -16, 16 )
 z_index = -1
 emitting = false
 amount = 5
 lifetime = 0.75
 local_coords = false
-process_material = SubResource( 3 )
+direction = Vector2(0, -1)
+gravity = Vector2(0, 250)
+spread = 20.0
+color = Color( 0.486275, 0.396078, 0.309804, 1 )
+initial_velocity_min = 100.0
+initial_velocity_max = 100.0
+scale_min = 1.25
+scale_max = 2.5
 
 [node name="Iman_tex" type="Sprite2D" parent="."]
 material = SubResource( 4 )

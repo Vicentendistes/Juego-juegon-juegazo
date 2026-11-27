@@ -10,3 +10,5 @@ La rama `codex/juegazo-godot4` conserva la adaptación local y la completa para 
 Se migraron las baldosas colocadas y sus colisiones al formato de Godot 4. Los niveles 1 y 3 arrastraban referencias a una baldosa ausente también en la versión publicada de Godot 3.5.1. Se omitieron esas celdas inválidas. Las reglas de pintura de los autotiles quedan pendientes si se vuelven a editar los niveles.
 
 Se verificaron el menú, el tutorial, el salto, la atracción, la pausa, el avance de nivel y el guardado en un archivo de prueba.
+
+La revisión de escritorio recupera el origen del parallax de Godot 3 y la alineación de las baldosas grandes del tutorial con sus colisiones. El polvo de los bloques y las ráfagas de muerte y nieve usan partículas de CPU con los parámetros de los efectos originales. Se confirmó que los tres efectos se dibujan en Compatibility.

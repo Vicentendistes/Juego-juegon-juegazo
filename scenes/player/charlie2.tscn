@@ -1,5 +1,6 @@
 [gd_scene format=3]
 
+[ext_resource type="Script" path="res://scenes/scripts/parallax_camera_origin.gd" id="legacy_parallax"]
 [ext_resource type="Script" path="res://scenes/scripts/charlie.gd" id="1_nkecc"]
 [ext_resource type="Texture2D" path="res://assets/Glacial-mountains-parallax-background_vnitti/Layers/sky_lightened.png" id="2_b28b7"]
 [ext_resource type="Script" path="res://scenes/scripts/cloud_layer.gd" id="3_jj2c0"]
@@ -339,6 +340,7 @@ collision_mask = 3
 script = ExtResource("1_nkecc")
 
 [node name="ParallaxBackground" type="ParallaxBackground" parent="." unique_id=99918240]
+script = ExtResource("legacy_parallax")
 process_mode = 3
 
 [node name="ParallaxLayer0" type="ParallaxLayer" parent="ParallaxBackground" unique_id=1685832997]
