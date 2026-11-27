@@ -486,6 +486,7 @@ hframes = 4
 position = Vector2(51, -27)
 
 [node name="Camera2D" type="Camera2D" parent="Pivot/CameraOffset" unique_id=1711912194]
+process_callback = 0
 position_smoothing_enabled = true
 drag_horizontal_enabled = true
 drag_vertical_enabled = true
