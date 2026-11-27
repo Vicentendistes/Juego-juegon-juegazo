@@ -1,4 +1,4 @@
-[gd_scene load_steps=19 format=2]
+[gd_scene load_steps=20 format=2]
 
 [ext_resource path="res://scenes/scripts/check_point.gd" type="Script" id=1]
 [ext_resource path="res://assets/fuego/fire_base.png" type="Texture2D" id=2]
@@ -91,7 +91,7 @@ tracks/2/keys = {
 [sub_resource type="Animation" id=3]
 resource_name = "loop"
 length = 0.8
-loop = true
+loop_mode = 1
 tracks/0/type = "value"
 tracks/0/path = NodePath("Fire:frame")
 tracks/0/interp = 1
@@ -185,7 +185,10 @@ switch_mode = 2
 
 [sub_resource type="AnimationNodeStateMachineTransition" id=15]
 switch_mode = 2
-auto_advance = true
+advance_mode = 2
+
+[sub_resource type="AnimationNodeStateMachineTransition" id=16]
+advance_mode = 2
 
 [sub_resource type="AnimationNodeStateMachine" id=9]
 states/end/node = SubResource( 12 )
@@ -194,8 +197,7 @@ states/loop/node = SubResource( 5 )
 states/loop/position = Vector2( 337, 82 )
 states/start/node = SubResource( 6 )
 states/start/position = Vector2( 599, 82 )
-transitions = [ "loop", "end", SubResource( 13 ), "end", "start", SubResource( 14 ), "start", "loop", SubResource( 15 ) ]
-start_node = "loop"
+transitions = [ "Start", "loop", SubResource( 16 ), "loop", "end", SubResource( 13 ), "end", "start", SubResource( 14 ), "start", "loop", SubResource( 15 ) ]
 
 [sub_resource type="AnimationNodeStateMachinePlayback" id=10]
 

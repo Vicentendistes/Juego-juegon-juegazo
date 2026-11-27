@@ -1,4 +1,4 @@
-[gd_scene load_steps=16 format=3 uid="uid://b7iskuj2pdyd"]
+[gd_scene load_steps=15 format=3 uid="uid://b7iskuj2pdyd"]
 
 [ext_resource type="Theme" uid="uid://sk7y31jihbvs" path="res://resources/new_theme.tres" id="1"]
 [ext_resource type="Script" path="res://ui/main_menu.gd" id="2"]
@@ -14,15 +14,6 @@
 [ext_resource type="Script" path="res://scenes/scripts/ParallaxLayer6.gd" id="12"]
 [ext_resource type="Script" path="res://scenes/scripts/ParallaxLayer5.gd" id="13"]
 [ext_resource type="Script" path="res://scenes/scripts/cloud_layer.gd" id="14"]
-
-[sub_resource type="FontFile" id="1"]
-fallbacks = Array[Font]([ExtResource("3")])
-cache/0/16/0/ascent = 0.0
-cache/0/16/0/descent = 0.0
-cache/0/16/0/underline_position = 0.0
-cache/0/16/0/underline_thickness = 0.0
-cache/0/16/0/scale = 1.0
-cache/0/16/0/kerning_overrides/16/0 = Vector2(0, 0)
 
 [node name="MainMenu" type="MarginContainer"]
 process_mode = 3
@@ -50,8 +41,10 @@ size_flags_vertical = 6
 
 [node name="Label" type="Label" parent="HBoxContainer/VBoxContainer"]
 layout_mode = 2
-theme_override_fonts/font = SubResource("1")
+theme_override_fonts/font = ExtResource("3")
+theme_override_font_sizes/font_size = 32
 text = "JUEGAZO"
+horizontal_alignment = 1
 
 [node name="Play" type="Button" parent="HBoxContainer/VBoxContainer"]
 unique_name_in_owner = true

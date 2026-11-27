@@ -6,6 +6,10 @@
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_vgdrk"]
 texture = ExtResource("2")
+margins = Vector2i(112, 48)
+0:0/0 = 0
+1:0/0 = 0
+2:0/0 = 0
 
 [sub_resource type="TileSet" id="3"]
 sources/1 = SubResource("TileSetAtlasSource_vgdrk")
@@ -56,6 +60,7 @@ script = ExtResource("1")
 scale = Vector2(5, 5)
 tile_set = SubResource("3")
 format = 2
+layer_0/tile_data = PackedInt32Array(65534, 1, 0, 65535, 65537, 0, 0, 65537, 0, 1, 131073, 0)
 
 [node name="Sprite2D" type="Sprite2D" parent="."]
 position = Vector2(5.96046e-08, -40)

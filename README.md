@@ -12,3 +12,5 @@ Se migraron las baldosas colocadas y sus colisiones al formato de Godot 4. Los n
 Se verificaron el menú, el tutorial, el salto, la atracción, la pausa, el avance de nivel y el guardado en un archivo de prueba.
 
 La revisión de escritorio recupera el origen del parallax de Godot 3 y la alineación de las baldosas grandes del tutorial con sus colisiones. El polvo de los bloques y las ráfagas de muerte y nieve usan partículas de CPU con los parámetros de los efectos originales. Se confirmó que los tres efectos se dibujan en Compatibility.
+
+Se recuperaron la animación de las llamas de los puntos de control, las cuatro baldosas bajo el personaje del menú y el tamaño de la tipografía Pizel del menú y el tutorial. Las partículas visibles de polvo, muerte y nieve tienen un 50 % más de escala para que se distingan mejor.
