@@ -124,20 +124,6 @@ size_flags_vertical = 1
 min_value = -24.0
 max_value = 0.0
 
-[node name="CenterContainer2" type="CenterContainer" parent="VBoxContainer"]
-offset_top = 187.0
-offset_right = 170.0
-offset_bottom = 211.0
-size_flags_vertical = 10
-
-[node name="Clean" type="Button" parent="VBoxContainer/CenterContainer2"]
-unique_name_in_owner = true
-offset_left = 29.0
-offset_right = 141.0
-offset_bottom = 24.0
-size_flags_horizontal = 4
-text = "Desbloquear"
-
 [node name="CenterContainer" type="CenterContainer" parent="VBoxContainer"]
 offset_top = 226.0
 offset_right = 170.0
