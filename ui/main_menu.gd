@@ -13,6 +13,7 @@ func _ready():
 	play.connect("pressed", Callable(self, "_on_play_pressed"))
 	settings.connect("pressed", Callable(self, "_on_settings_pressed"))
 	credits.connect("pressed", Callable(self, "_on_credits_pressed"))
+	exit.visible = not OS.has_feature("web")
 	exit.connect("pressed", Callable(self, "_on_exit_pressed"))
 	play.grab_focus()
 	
