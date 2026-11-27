@@ -5,7 +5,6 @@ extends MarginContainer
 @onready var music = $"%Music"
 @onready var sound = $"%Sound"
 @onready var tiempo = $"%Tiempo"
-@onready var clean = $"%Clean"
 
 func _ready():
 	if ((get_window().mode == Window.MODE_EXCLUSIVE_FULLSCREEN) or (get_window().mode == Window.MODE_FULLSCREEN)):
@@ -13,7 +12,6 @@ func _ready():
 		
 	if Global.time_show:
 		tiempo.button_pressed = true
-	clean.connect("pressed", Callable(self, "_on_clean_pressed"))
 	back.connect("pressed", Callable(self, "_on_back_pressed"))
 	fullscreen.connect("toggled", Callable(self, "_on_fullscreen_toggled"))
 	fullscreen.grab_focus()
@@ -36,7 +34,3 @@ func _on_tiempo_toggled(button_pressed):
 func _on_Music_value_changed(value):
 	MusicController.volume = value
 	MusicController.update()
-
-func _on_clean_pressed():
-	Data.clean_data()
-	

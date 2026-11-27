@@ -14,3 +14,5 @@ Se verificaron el menú, el tutorial, el salto, la atracción, la pausa, el avan
 La revisión de escritorio recupera el origen del parallax de Godot 3 y la alineación de las baldosas grandes del tutorial con sus colisiones. El polvo de los bloques y las ráfagas de muerte y nieve usan partículas de CPU con los parámetros de los efectos originales. Se confirmó que los tres efectos se dibujan en Compatibility.
 
 Se recuperaron la animación de las llamas de los puntos de control, las cuatro baldosas bajo el personaje del menú y el tamaño de la tipografía Pizel del menú y el tutorial. Las partículas visibles de polvo, muerte y nieve tienen un 50 % más de escala para que se distingan mejor.
+
+La segunda capa del tutorial tenía colisiones desplazadas ocho píxeles a la izquierda y arriba. Se centraron esas formas y se compararon ambas capas contra Godot 3.5.1, tanto en su dibujo como con un muestreo de colisiones cada dos píxeles. Se recuperaron los íconos de las casillas de Godot 3, se dio más margen a los botones y se retiró Desbloquear de Ajustes. Las partículas visibles ahora miden entre 3 y 5 píxeles del juego en su tamaño base.
