@@ -17,4 +17,4 @@ Se recuperaron la animación de las llamas de los puntos de control, las cuatro 
 
 La segunda capa del tutorial tenía colisiones desplazadas ocho píxeles a la izquierda y arriba. Se centraron esas formas y se compararon ambas capas contra Godot 3.5.1, tanto en su dibujo como con un muestreo de colisiones cada dos píxeles. Se recuperaron los íconos de las casillas de Godot 3, se dio más margen a los botones y se retiró Desbloquear de Ajustes. Las partículas visibles ahora miden entre 3 y 5 píxeles del juego en su tamaño base.
 
-La cámara vuelve a actualizarse en el paso de física, como en Godot 3, con los mismos márgenes y suavizado. Las casillas de ajustes conservan sus iconos y tienen un marco azul. El tamaño base de las partículas visibles se unificó en 10 píxeles del juego.
+La cámara vuelve a actualizarse en el paso de física, como en Godot 3, con los mismos márgenes y suavizado. Las casillas de ajustes conservan sus iconos y tienen un marco azul. El tamaño base de las partículas visibles se unificó en 3 píxeles del juego.
