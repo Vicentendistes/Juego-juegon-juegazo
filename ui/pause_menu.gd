@@ -108,6 +108,8 @@ func completed()->void:
 	Data.set_max_time(Global.time)
 	Data.set_max_colection(len(Data.current_colection))
 	Data.set_max_level(Data.current_level + 1)#actualiza el progreso
+	if OS.has_feature("web"):
+		Data.save_data()
 	self.set_process_input(false)
 	Global.time_on = false
 	var time = Global.time
