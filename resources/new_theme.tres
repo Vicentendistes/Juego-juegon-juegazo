@@ -1,4 +1,4 @@
-[gd_resource type="Theme" load_steps=10 format=3 uid="uid://sk7y31jihbvs"]
+[gd_resource type="Theme" load_steps=9 format=3 uid="uid://sk7y31jihbvs"]
 
 [ext_resource type="FontFile" uid="uid://bt2wbsl3uivl8" path="res://fonts/Pizel.ttf" id="1"]
 
@@ -76,17 +76,9 @@ color = Color(1, 1, 1, 1)
 grow_begin = -90.0
 grow_end = -90.0
 
-[sub_resource type="FontFile" id="1"]
-fallbacks = Array[Font]([ExtResource("1")])
-cache/0/16/0/ascent = 0.0
-cache/0/16/0/descent = 0.0
-cache/0/16/0/underline_position = 0.0
-cache/0/16/0/underline_thickness = 0.0
-cache/0/16/0/scale = 1.0
-cache/0/16/0/kerning_overrides/16/0 = Vector2(0, 0)
-
 [resource]
-default_font = SubResource("1")
+default_font = ExtResource("1")
+default_font_size = 16
 Button/styles/disabled = SubResource("2")
 Button/styles/focus = SubResource("3")
 Button/styles/hover = SubResource("4")

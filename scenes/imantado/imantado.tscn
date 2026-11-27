@@ -37,8 +37,8 @@ gravity = Vector2(0, 250)
 spread = 30.0
 initial_velocity_min = 100.0
 initial_velocity_max = 100.0
-scale_min = 1.25
-scale_max = 2.5
+scale_min = 1.875
+scale_max = 3.75
 color_ramp = SubResource( 98 )
 
 [node name="Iman_tex" type="Sprite2D" parent="."]

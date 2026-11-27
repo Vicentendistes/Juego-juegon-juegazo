@@ -16,23 +16,6 @@
 [ext_resource type="PackedScene" path="res://scenes/check_point.tscn" id="14_1scew"]
 [ext_resource type="Script" path="res://scenes/scripts/check_point.gd" id="15_ox46o"]
 
-[sub_resource type="FontFile" id="61"]
-fallbacks = Array[Font]([ExtResource("3_1yp8y")])
-cache/0/variation_coordinates = {}
-cache/0/face_index = 0
-cache/0/embolden = 0.0
-cache/0/transform = Transform2D(1, 0, 0, 1, 0, 0)
-cache/0/spacing_top = 0
-cache/0/spacing_bottom = 0
-cache/0/spacing_space = 0
-cache/0/spacing_glyph = 0
-cache/0/baseline_offset = 0.0
-cache/0/16/0/ascent = 0.0
-cache/0/16/0/descent = 0.0
-cache/0/16/0/underline_position = 0.0
-cache/0/16/0/underline_thickness = 0.0
-cache/0/16/0/scale = 1.0
-
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_djge3"]
 texture = ExtResource("4_wy6tm")
 margins = Vector2i(80, 80)
@@ -6977,7 +6960,8 @@ offset_top = -88.0
 offset_right = 164.0
 offset_bottom = -4.0
 theme = ExtResource("2_iy1dn")
-theme_override_fonts/font = SubResource("61")
+theme_override_fonts/font = ExtResource("3_1yp8y")
+theme_override_font_sizes/font_size = 8
 text = "espacio o w para saltar
 A, D para moverse"
 horizontal_alignment = 1
@@ -6989,7 +6973,8 @@ offset_top = -8.0
 offset_right = 1060.0
 offset_bottom = 76.0
 theme = ExtResource("2_iy1dn")
-theme_override_fonts/font = SubResource("61")
+theme_override_fonts/font = ExtResource("3_1yp8y")
+theme_override_font_sizes/font_size = 8
 text = "Presiona
 -> para repeler
 <- para atraer"
