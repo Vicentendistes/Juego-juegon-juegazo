@@ -20,3 +20,5 @@ La segunda capa del tutorial tenía colisiones desplazadas ocho píxeles a la iz
 La cámara vuelve a actualizarse en el paso de física, como en Godot 3, con los mismos márgenes y suavizado. Las casillas de ajustes conservan sus iconos y tienen un marco azul. El tamaño base de las partículas visibles se unificó en 2 píxeles del juego.
 
 El preset **Web** exporta a `.builds/web/index.html` con el renderizador Compatibility y sin hilos. Para el portafolio, copia el conjunto de archivos del export a `dist/demos/juegazo/`.
+
+Los muñecos de nieve detectan al jugador en la capa 1 y a los bloques imantados en la capa 2. Godot 3 aceptaba también el cruce en sentido inverso entre la máscara del bloque y la capa del muñeco. En Godot 4 el área debe incluir explícitamente ambas capas en su máscara para registrar el coleccionable.
